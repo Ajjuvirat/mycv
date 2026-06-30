@@ -1,2 +1,2 @@
 # mycv
-hosting my updated c ro resume
+hosting my updated cv
